@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+httpx
+pandas
+scipy
+scikit-learn
+streamlit
+numpy
